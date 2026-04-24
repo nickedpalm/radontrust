@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "radon-tester-vetting-guide",
+    "title": "Radon Tester Vetting Guide",
+    "subtitle": "Find qualified radon testers before you hire one",
+    "description": "Learn what credentials matter, which questions to ask, and red flags to watch for when selecting a radon professional. Protect your family with confidence.",
+    "bullets": [
+      "Verify NRPP certification\u2014the only credential that counts",
+      "5 critical questions that separate qualified pros from unlicensed operators",
+      "Why radon test results vary and how to spot bad data",
+      "State-specific regulations that affect your testing requirements"
+    ],
+    "pdfUrl": "/guides/pdf/radon-tester-vetting-guide.pdf",
+    "category": "Vetting"
+  },
+  {
+    "slug": "radon-testing-preparation-checklist",
+    "title": "Radon Testing Preparation Checklist",
+    "subtitle": "Ensure accurate results and protect your family's health",
+    "description": "Learn how to prepare your home for radon testing so inspectors get reliable measurements. This checklist covers sealing, ventilation, and timing to help you make informed decisions about mitigation.",
+    "bullets": [
+      "Seal air leaks that skew test results by 20\u201330 percent",
+      "Know NRPP inspector requirements before scheduling your appointment",
+      "Identify which rooms qualify for legal radon testing in your state",
+      "Avoid costly retesting with proper pre-test home preparation"
+    ],
+    "pdfUrl": "/guides/pdf/radon-testing-preparation-checklist.pdf",
+    "category": "How-To"
+  },
+  {
+    "slug": "radon-testing-rate-guide-2026",
+    "title": "Radon Testing Rate Guide 2026",
+    "subtitle": "Compare local radon testing costs before you hire",
+    "description": "See what NRPP-certified radon contractors charge in your area. Understand testing pricing, mitigation estimates, and how to avoid overpaying for this critical home safety service.",
+    "bullets": [
+      "Average radon testing costs by state and region",
+      "Pricing differences: initial test vs. post-mitigation verification",
+      "What NRPP certification means for contractor rates",
+      "Red flags in radon contractor quotes to watch for"
+    ],
+    "pdfUrl": "/guides/pdf/radon-testing-rate-guide-2026.pdf",
+    "category": "Pricing"
+  }
+]

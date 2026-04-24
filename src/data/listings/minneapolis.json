@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "minnesota-radon-specialists-minneapolis",
+    "name": "Minnesota Radon Specialists",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "612-940-3796",
+    "website": "https://www.radonmn.com",
+    "email": "service@radonmn.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Radon and Vapor Intrusion Mitigation contractor servicing Minneapolis and St. Paul, specializing in radon testing, radon mitigation, and VOC mitigation. Certified by AARST-NRPP and licensed by Minnesota Department of Health.",
+    "certifications": [],
+    "services": [
+      "Radon testing",
+      "Radon mitigation",
+      "VOC mitigation",
+      "Multi-family and school building services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:34",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "efficient",
+        "high-quality workmanship",
+        "clean",
+        "quick installation",
+        "recommended"
+      ],
+      "highlights": [
+        {
+          "text": "I would highly recommend their work to anyone!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Pleasantly surprised with their professionalism and efficiency",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Professionally installed and looks like it's supposed to be there",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Took a lot less time than we thought and cleaned up very nicely",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Minnesota Radon Specialists has an excellent reputation with consistently positive reviews praising their professionalism, efficiency, quality workmanship, and attention to aesthetic details."
+    }
+  },
+  {
+    "slug": "radon-reduction-inc-minneapolis",
+    "name": "Radon Reduction Inc.",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "9529943483",
+    "website": "https://radonreductioninc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides radon mitigation systems in Minnesota with free estimates.",
+    "certifications": [],
+    "services": [
+      "Radon mitigation systems",
+      "Free estimates"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:34",
+    "sentiment": null
+  }
+]

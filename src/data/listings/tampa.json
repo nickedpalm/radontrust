@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "radon-authority-tampa",
+    "name": "Radon Authority",
+    "city": "Tampa",
+    "state": "FL",
+    "address": "2975 Bee Ridge Rd STE C Unit 3, Sarasota, FL 34239",
+    "lat": 27.9449854,
+    "lng": -82.4583107,
+    "phone": "(941) 706-1815",
+    "website": "https://radonauthority.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "30 years experience in radon testing and mitigation. Florida certified radon contractor serving single family, condominium, multi-family, and commercial properties throughout Florida and the United States. Serves multiple counties including Sarasota, Hillsborough, Pinellas, Lee, and Palm Beach.",
+    "certifications": [],
+    "services": [
+      "Radon Mitigation",
+      "Radon Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:17:21",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.6,
+      "keywords": [
+        "radon mitigation",
+        "radon testing",
+        "price quote",
+        "guarantee",
+        "service"
+      ],
+      "highlights": [
+        {
+          "text": "Why hire Radon Authority for radon mitigation and testing?",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Is there a Guarantee after the radon mitigation system has been installed?",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Ready for a radon mitigation and radon testing price quote?",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Limited review content available; website appears to focus on service offerings and guarantees with a neutral-to-positive promotional tone."
+    }
+  }
+]

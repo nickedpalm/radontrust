@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "affordable-radon-southwest-phoenix",
+    "name": "Affordable Radon Southwest",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "Not provided",
+    "website": "https://affordableradonsw.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Over 19 years of expertise in residential and commercial radon mitigation. Serves Arizona, Texas, New Mexico, and southwest Colorado.",
+    "certifications": [],
+    "services": [
+      "residential radon mitigation",
+      "commercial radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:20",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "affordable",
+        "knowledgeable technicians",
+        "timely",
+        "excellent communication",
+        "great warranties"
+      ],
+      "highlights": [
+        {
+          "text": "They were timely, professional and took the time to explain the various options",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Completely competent and affordable. What more could you ask for?",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Price wise affordable radon can't be beat either and their warranties are better than anyone else!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The technicians were knowledgeable, communicative, helpful, and efficient",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Affordable Radon Southwest has an exceptionally strong reputation with consistently positive reviews praising professional service, competitive pricing, knowledgeable technicians, and superior warranties."
+    }
+  },
+  {
+    "slug": "protect-environmental-phoenix",
+    "name": "Protect Environmental",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "Not provided",
+    "website": "https://www.protectenvironmental.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified radon testing and mitigation services in Phoenix. Specializes in radon level reduction.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "vapor intrusion services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:20",
+    "sentiment": null
+  }
+]

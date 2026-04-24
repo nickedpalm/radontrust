@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "airscan-environmental-omaha",
+    "name": "Airscan Environmental",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "402-599-0045",
+    "website": "https://radonmitigationomaha.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified and licensed radon measurement specialists in Nebraska and Iowa. Specializes in commercial and residential radon testing, mitigation system design and installation, system repair, and thermal imaging inspections.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation system design and installation",
+      "radon system repair",
+      "thermal imaging inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:55",
+    "sentiment": null
+  },
+  {
+    "slug": "radon-defense-midwest-omaha",
+    "name": "Radon Defense Midwest",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "402-226-5233",
+    "website": "https://www.radonmidwest.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional radon testing and mitigation contractor serving Greater Omaha and surrounding areas. Part of National Radon Defense network. Offers radon testing, mitigation system installation, and indoor air quality services.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation system installation",
+      "indoor air quality services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "good job",
+        "cleaned up well",
+        "great",
+        "seamless",
+        "professional",
+        "effective results"
+      ],
+      "highlights": [
+        {
+          "text": "Our levels dropped 60% in 14 hours! We are now at a 3.1...",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everything was great! The crew treated us well, were very...",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Good, all good, yes we'd refer you.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "System is running fine. Pretty seamless...",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Radon Defense Midwest has an excellent reputation with consistently positive reviews praising effective radon reduction, professional crew behavior, thorough cleanup, and reliable system performance."
+    }
+  },
+  {
+    "slug": "radon-pros-omaha",
+    "name": "Radon Pros",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "14614 Grover St Ste. 200, Omaha, NE 68144",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "402-639-1100",
+    "website": "https://www.radonpros.com",
+    "email": "service@radonpros.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified radon testing and mitigation contractor with over 7,500 installed systems since 2006. NRPP-certified specialists offering personalized radon mitigation services.",
+    "certifications": [],
+    "services": [
+      "radon mitigation system installation",
+      "radon testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "pleasant",
+        "well-executed",
+        "reliable",
+        "customer service"
+      ],
+      "highlights": [
+        {
+          "text": "Every aspect of the job, from booking the order to finishing it, was done well.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very pleasant people to work with!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Radon Pros has excellent customer reputation with consistently praised service quality, professionalism, and customer-friendly interactions throughout the entire job process."
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How much does radon mitigation cost?",
+    "answer": "Most homeowners pay between $800 and $2,500 for a complete mitigation system. The range depends on your home's size, foundation type (basement, slab, or crawl space), and whether multiple suction points are needed. Get a written quote before committing \u2014 unusually low bids sometimes signal shortcuts that won't reliably reduce levels."
+  },
+  {
+    "question": "Does radon mitigation cost more for larger or multi-level homes?",
+    "answer": "Yes. Larger footprints and complex layouts often require multiple sub-slab suction points or fans, which adds to material and labor costs. A contractor should assess your foundation layout and test results before quoting \u2014 a single system that undersizes the job won't reliably fix the problem."
+  },
+  {
+    "question": "Is sealing cracks enough, or do I need a full mitigation system?",
+    "answer": "Sealing cracks alone is generally not sufficient. Radon permeates concrete even without visible gaps, so passive sealing rarely achieves durable reductions. Most homes need an active sub-slab depressurization system \u2014 a fan-driven vent that draws radon out before it enters living space. Sealing is often done as a complement to active systems, not a replacement."
+  },
+  {
+    "question": "What radon level requires mitigation, and what's the target after installation?",
+    "answer": "The EPA recommends action at 4 pCi/L or above. Reputable contractors guarantee reduction below that threshold and include a post-installation test to confirm. If levels remain elevated, they should adjust the system \u2014 add suction points or increase fan capacity \u2014 at no additional charge."
+  },
+  {
+    "question": "What certifications should a radon mitigation contractor have?",
+    "answer": "Look for certification from NRPP (National Radon Proficiency Program) or AARST-NRPP. Some states also require a separate contractor license, particularly for the electrical work involved in fan installation. Always ask for proof of certification and verify it's current \u2014 credentials can lapse."
+  },
+  {
+    "question": "Should I ask for references or proof of insurance before hiring?",
+    "answer": "Yes to both. Ask for liability insurance and workers' compensation coverage, and request a certificate rather than taking a contractor's word for it. References from recent jobs on similar foundation types are the most useful \u2014 a contractor comfortable with basements may have less experience with crawl spaces or slab-on-grade homes."
+  },
+  {
+    "question": "What does radon mitigation installation involve, and how long does it take?",
+    "answer": "A standard installation takes a few hours to a full day. The contractor drills a suction pit beneath your slab or in the crawl space, installs PVC piping routed to the exterior, mounts a continuously running fan, seals entry points, and tests the system pressure. A follow-up radon test (short-term or long-term) is typically scheduled after installation to confirm results."
+  },
+  {
+    "question": "Do radon contractors pull permits and handle electrical work?",
+    "answer": "Qualified contractors obtain any required permits and either hold an electrical license themselves or subcontract the fan wiring to a licensed electrician. Skipping permits or DIY-wiring the fan can violate local codes, affect your homeowner's insurance, and cause problems during a future home sale inspection."
+  },
+  {
+    "question": "What warranty should I expect on a radon mitigation system?",
+    "answer": "Most contractors offer one to five years on parts and labor, plus a performance guarantee that levels will stay below 4 pCi/L. Ask whether the warranty is transferable \u2014 this matters if you sell the home, since buyers and their agents will ask. Get all warranty terms in writing before work starts."
+  },
+  {
+    "question": "What happens if my radon levels don't drop after mitigation?",
+    "answer": "A reputable contractor will reassess the system, adjust fan size or add suction points, and retest until levels fall below 4 pCi/L \u2014 without charging extra. Confirm this is explicitly written into your contract. If a contractor won't commit to a performance guarantee, that's a red flag worth taking seriously before signing."
+  },
+  {
+    "question": "How quickly can radon mitigation be installed if I'm under contract to sell my home?",
+    "answer": "Most systems can be installed within one to a few days of scheduling, though some contractors charge a premium for expedited service. If radon came up during a buyer's inspection, act quickly \u2014 many purchase contracts include a radon contingency with a short remediation window. Confirm the contractor can also provide documentation for the buyer's agent."
+  },
+  {
+    "question": "Are radon-resistant features required in new construction?",
+    "answer": "Requirements vary by state and county. Some jurisdictions mandate passive radon-resistant new construction (RRNC) features like a sub-slab vent pipe and gas-permeable layer. These passive systems can be activated later by adding a fan, which costs significantly less than retrofitting an unprepared foundation. Check local codes before building in a high-radon zone."
+  }
+]

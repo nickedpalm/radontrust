@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "als-radon-environmental-inc-detroit",
+    "name": "ALS Radon & Environmental, Inc",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "269-215-4235",
+    "website": "https://www.alsradon.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Residential and commercial radon testing and mitigation with 45 years of industry experience, member of National Radon Defense",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "mold testing",
+      "mold removal",
+      "residential services",
+      "commercial services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:53",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "respectful",
+        "reliable",
+        "satisfied",
+        "above-and-beyond",
+        "clean"
+      ],
+      "highlights": [
+        {
+          "text": "100% satisfied with the system installed.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very careful and respectful of property",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I highly recommend this business",
+          "sentiment": "positive"
+        },
+        {
+          "text": "crew did the contracted job well, but engaged in above-and-beyond troubleshooting",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ALS Radon & Environmental, Inc. has exceptional reputation with overwhelmingly positive reviews praising their professionalism, respect for property, quality workmanship, and exceptional customer service."
+    }
+  },
+  {
+    "slug": "national-radon-defense-detroit",
+    "name": "National Radon Defense",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "529 106.7885",
+    "website": "https://www.nationalradondefense.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional radon mitigation and testing services using soil suction method and other solutions",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "soil suction method",
+      "free estimates"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:53",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "thorough",
+        "love at first sight",
+        "business growth",
+        "tools",
+        "professional team",
+        "expanding"
+      ],
+      "highlights": [
+        {
+          "text": "love at first sight!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "NRD System is incredibly thorough...Given all the tools we need to get going immediately",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I want personally thank Justin and Curt at National Radon Defense!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "National Radon Defense receives overwhelmingly positive reviews, with customers praising their thorough system, comprehensive tools, and exceptional service quality."
+    }
+  },
+  {
+    "slug": "protect-environmental-detroit",
+    "name": "Protect Environmental",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "1776950145",
+    "website": "https://www.protectenvironmental.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert radon and vapor intrusion services serving Ann Arbor, Detroit, and surrounding areas since 1988",
+    "certifications": [],
+    "services": [
+      "radon services",
+      "vapor intrusion services",
+      "radon testing",
+      "radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:53",
+    "sentiment": null
+  },
+  {
+    "slug": "swat-environmental-detroit",
+    "name": "SWAT Environmental",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "(734) 971-0446",
+    "website": "https://swat-radon.com",
+    "email": "swat@swat-radon.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Radon testing, mitigation, and remediation solutions for homes and businesses in Ann Arbor area",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "radon remediation",
+      "home radon services",
+      "business radon services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:53",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "american-radon-systems-ars-chicago",
+    "name": "American Radon Systems (ARS)",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "(815) 370-9682",
+    "website": "https://www.americanradonsystems.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 600,
+    "description": "Certified Radon Mitigation Professional with over 20 years of construction industry experience. Serves Chicago suburbs with professional radon testing and mitigation. Offers same-day quotes.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:17:30",
+    "sentiment": null
+  },
+  {
+    "slug": "protect-environmental-chicago",
+    "name": "Protect Environmental",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "1776950145",
+    "website": "https://www.protectenvironmental.com/locations/illinois-il/chicago-radon-and-vapor-intrusion-services/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert radon and vapor intrusion services in Chicago and surrounding areas. Proudly serving the region since 1986.",
+    "certifications": [],
+    "services": [
+      "radon services",
+      "vapor intrusion services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:17:30",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "clean",
+        "efficient",
+        "excellent results",
+        "customer care"
+      ],
+      "highlights": [
+        {
+          "text": "Lowered our levels from 11.5 to <0.4. Extremely neat and cleanly done.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "numbers were in the Ideal Range. They did a great job, I would recommend.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very knowledgeable, affordable, and clean. They explained everything.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Work areas left as clean if not cleaner than before they arrived.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Protect Environmental has an exceptional reputation with uniformly positive reviews praising their professional installation, knowledgeable technicians, attention to detail, and highly effective radon mitigation results."
+    }
+  },
+  {
+    "slug": "radon-detection-specialists-inc-chicago",
+    "name": "Radon Detection Specialists, Inc.",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "(630) 325-4443",
+    "website": "https://radondetection.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed radon testing professionals in Illinois. Self-described as 'The Most Trusted Name in Radon Testing.'",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon detection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:17:30",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "knowledgeable",
+        "professional",
+        "friendly",
+        "prompt",
+        "state of the art equipment",
+        "helpful"
+      ],
+      "highlights": [
+        {
+          "text": "They are very knowledgeable about radon and really explain things well.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Becky is wonderful to work with. So knowledgeable and helpful.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They have state of the art test equipment. They're prompt and professional.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Radon Detection Specialists, Inc. has an excellent reputation with consistently positive reviews praising their knowledgeable staff, professional service, and modern testing equipment."
+    }
+  }
+]

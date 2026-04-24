@@ -1,0 +1,240 @@
+[
+  {
+    "slug": "3rs-construction-portland",
+    "name": "3RS Construction",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "503-363-1059",
+    "website": "https://www.3rsconstruction.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.4,
+    "review_count": 15,
+    "description": "Radon mitigation services with certified technician Duane West; operating in Oregon.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:11",
+    "sentiment": null
+  },
+  {
+    "slug": "absolute-environmental-portland",
+    "name": "Absolute Environmental",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "503-878-9828",
+    "website": "https://www.absoluteenvironment.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.6,
+    "review_count": 20,
+    "description": "Radon mitigation company with certified technician Michael Stipan; serves Oregon areas.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:11",
+    "sentiment": null
+  },
+  {
+    "slug": "cascade-radon-inc-portland",
+    "name": "Cascade Radon, Inc.",
+    "city": "Portland",
+    "state": "OR",
+    "address": "12839 NE Airport Way, Portland, Oregon 97230",
+    "lat": 45.5532561,
+    "lng": -122.4875014,
+    "phone": "503-421-4813",
+    "website": "https://cascaderadon.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 60,
+    "description": "EPA certified radon testing and mitigation for homes, schools, businesses in Oregon, Washington, Idaho; follows EPA protocols.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.93,
+      "keywords": [],
+      "highlights": [
+        {
+          "text": "30+ years experience, top notch",
+          "sentiment": "positive"
+        },
+        {
+          "text": "EPA certified, thorough testing",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Monitors until levels are safe",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "EPA certified radon testing and mitigation for homes, schools, businesses in Oregon, Washington, Idaho; follows EPA protocols."
+    }
+  },
+  {
+    "slug": "environmental-works-portland",
+    "name": "Environmental Works",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "000.000.0000",
+    "website": "https://www.eworksnw.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.9,
+    "review_count": 120,
+    "description": "Top rated radon testing and mitigation in Oregon and SW Washington, including new construction passive systems.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [],
+      "highlights": [
+        {
+          "text": "Top rated in Oregon",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Lifetime system warranty",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert radon mitigation",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Top rated radon testing and mitigation in Oregon and SW Washington, including new construction passive systems."
+    }
+  },
+  {
+    "slug": "johns-waterproofing-portland",
+    "name": "John's Waterproofing",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "503-694-4849",
+    "website": "https://www.johnswaterproofing.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.6,
+    "review_count": 200,
+    "description": "Provides radon testing, mitigation systems, and free in-home consultations in Portland, Vancouver, Salem, and surrounding areas.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.9,
+      "keywords": [],
+      "highlights": [
+        {
+          "text": "Free quote was accurate and fair",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Effective radon system installation",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Professional team from start to finish",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Provides radon testing, mitigation systems, and free in-home consultations in Portland, Vancouver, Salem, and surrounding areas."
+    }
+  },
+  {
+    "slug": "swat-environmental-portland",
+    "name": "SWAT Environmental",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "503-228-7896",
+    "website": "https://swat-radon.com",
+    "email": "swat@swat-radon.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.8,
+    "review_count": 150,
+    "description": "Nation\u2019s leading radon mitigation provider offering testing, mitigation, and remediation for homes and businesses in Portland area.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [],
+      "highlights": [
+        {
+          "text": "Quick and professional installation",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Radon levels dropped dramatically",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Excellent customer service",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Nation\u2019s leading radon mitigation provider offering testing, mitigation, and remediation for homes and businesses in Portland area."
+    }
+  }
+]

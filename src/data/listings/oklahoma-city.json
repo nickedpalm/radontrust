@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "arrowhead-home-inspections-llc-oklahoma-city",
+    "name": "Arrowhead Home Inspections, LLC",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified radon professional offering testing and mitigation services.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:44",
+    "sentiment": null
+  },
+  {
+    "slug": "blackshare-environmental-solutions-oklahoma-city",
+    "name": "Blackshare Environmental Solutions",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified radon professional offering testing and mitigation.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:44",
+    "sentiment": null
+  },
+  {
+    "slug": "clear-radon-oklahoma-city",
+    "name": "Clear Radon",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "5436171795",
+    "website": "https://www.clearradon.co/oklahoma-radon-testing-mitigation",
+    "email": "user@domain.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides certified radon testing and mitigation services in the greater Oklahoma City and Tulsa areas for residential and commercial properties.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "residential and commercial"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:44",
+    "sentiment": null
+  },
+  {
+    "slug": "southwest-radon-eliminators-oklahoma-city",
+    "name": "Southwest Radon Eliminators",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "(512) 450-7671",
+    "website": "https://southwestradoneliminators.com/oklahoma-city-ok/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers NRPP certified radon testing and mitigation services for homes and businesses in Oklahoma City and Oklahoma County.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "commercial services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:44",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "thorough",
+        "responsive",
+        "effective communication",
+        "convenient scheduling",
+        "knowledgeable owner"
+      ],
+      "highlights": [
+        {
+          "text": "Owner Lynn was very professional and thorough with the process. Answered all our questions.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He responded immediately and set an appointment that was convenient for me. He arrived early.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Incredibly thorough & professional. Communication throughout was timely, effective & accurate.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Successfully got our high radon levels under the recommended levels. Highly recommend.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Southwest Radon Eliminators receives overwhelmingly positive reviews, with customers consistently praising the owner's professionalism, thoroughness, responsiveness, and effective radon remediation results."
+    }
+  }
+]

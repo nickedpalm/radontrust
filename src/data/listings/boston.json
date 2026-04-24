@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "eagle-environmental-inc-boston",
+    "name": "Eagle Environmental Inc.",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "1-800-69-RADON (72366)",
+    "website": "https://radonsystems.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Massachusetts' leading radon mitigation company since 1987, specializing in residential and commercial systems with free evaluations, thorough inspections, and one-day installations.",
+    "certifications": [],
+    "services": [
+      "radon mitigation systems",
+      "free evaluations",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:18:17",
+    "sentiment": null
+  },
+  {
+    "slug": "swat-radon-boston",
+    "name": "SWAT Radon",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "(800) 667-2366",
+    "website": "https://swat-radon.com/radon-mitigation/massachusetts/",
+    "email": "swat@swat-radon.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Local radon mitigation specialists offering testing and solutions for residential, real estate, and new construction across Massachusetts regions.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "mitigation",
+      "new construction"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:18:17",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.5,
+      "keywords": [
+        "availability",
+        "technician",
+        "service",
+        "radon testing"
+      ],
+      "highlights": [
+        {
+          "text": "Radon Technician Nearby",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Insufficient review data available; only a service availability listing detected without substantive customer feedback."
+    }
+  },
+  {
+    "slug": "walter-irwin-radon-mitigation-boston",
+    "name": "Walter Irwin Radon Mitigation",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "978-621-6429",
+    "website": "https://www.walterirwinradonmitigation.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides radon mitigation and testing services in Massachusetts with systems typically costing $850-$2,500 and post-mitigation testing.",
+    "certifications": [],
+    "services": [
+      "radon mitigation",
+      "radon testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:18:17",
+    "sentiment": null
+  }
+]

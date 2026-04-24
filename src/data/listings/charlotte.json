@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "blue-ridge-radon-solutions-charlotte",
+    "name": "Blue Ridge Radon Solutions",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "1570758537",
+    "website": "https://blueridgeradonsolutions.com",
+    "email": "info@blueridgeradonsolutions.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Professional radon testing and mitigation services since 1999 for residential homes, real estate, government properties, new construction, commercial buildings, and VIM/VOC projects.",
+    "certifications": [],
+    "services": [
+      "radon mitigation systems",
+      "radon testing",
+      "VIM and VOC mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:18:25",
+    "sentiment": null
+  },
+  {
+    "slug": "delta-radon-charlotte",
+    "name": "Delta Radon",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "8407427449",
+    "website": "https://www.deltaradon.com",
+    "email": "deltaradon@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers customized radon mitigation solutions with a guarantee to reduce levels below 4.0 pCi/L.",
+    "certifications": [],
+    "services": [
+      "radon mitigation",
+      "customized systems"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:18:25",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "responsive",
+        "knowledgeable",
+        "professional",
+        "fair pricing",
+        "efficient",
+        "communicative"
+      ],
+      "highlights": [
+        {
+          "text": "Very responsive, knowledgeable and efficient. Worked well with us to place the system and solved our radon problems.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "A+ company. Reliable, honest, prompt and great communication...Highly recommend this company!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The system was put in and resulted in a reduction of 15 to 0.5!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "went above and beyond to get the problem fixed",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Delta Radon has an exceptionally strong reputation with consistently positive reviews praising Troy's responsiveness, expertise, fair pricing, and exceptional customer service in solving radon mitigation problems."
+    }
+  }
+]

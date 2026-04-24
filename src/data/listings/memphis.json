@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "swat-radon-west-tennessee-memphis",
+    "name": "SWAT Radon - West Tennessee",
+    "city": "Memphis",
+    "state": "TN",
+    "address": "",
+    "lat": 35.1460249,
+    "lng": -90.0517638,
+    "phone": "901-388-4445",
+    "website": "https://swat-radon.com",
+    "email": "swat@swat-radon.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Radon testing and mitigation serving West Tennessee including Memphis, Jackson, and Dyersburg.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:18:45",
+    "sentiment": null
+  }
+]

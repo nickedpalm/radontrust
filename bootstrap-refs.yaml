@@ -1,0 +1,145 @@
+generated_at: '2026-04-24T20:31:30+00:00'
+refs:
+  cf.d1_db:
+    extra:
+      binding_name: LEADS_DB
+    id: 8ec7d4b8-bb24-4f1b-91a8-6e53e22a8584
+    kind: cf.d1_db
+    name: directory_radontrust
+  cf.dns_records:
+    extra:
+      content: radontrust.pages.dev
+      zone_id: 03c7ee5b650e78dec75f81fc39ead570
+    id: af64414f64b6a886e95bea59666d1038
+    kind: cf.dns_records
+    name: radontrust.com
+  cf.email_routing:
+    extra:
+      enabled: true
+    id: 03c7ee5b650e78dec75f81fc39ead570
+    kind: cf.email_routing
+    name: radontrust.com
+  cf.pages_project:
+    extra:
+      subdomain: radontrust.pages.dev
+    id: radontrust
+    kind: cf.pages_project
+    name: radontrust
+  cf.r2_bucket:
+    extra:
+      binding_name: PHOTOS
+    id: radontrust-photos
+    kind: cf.r2_bucket
+    name: radontrust-photos
+  cf.turnstile:
+    extra:
+      secret: 0x4AAAAAADCqZ-T8mT-FBqUaemOnUKclgkI
+    id: 0x4AAAAAADCqZ_E-JcTqK6lE
+    kind: cf.turnstile
+    name: radontrust
+  content.enrich:
+    extra:
+      exported: 104
+    id: /home/nick/directory-factory/factory/verticals/radontrust/src/data/listings
+    kind: content.enrich
+    name: radontrust
+  content.faqs:
+    extra:
+      count: 12
+    id: /home/nick/directory-factory/factory/verticals/radontrust/src/data/faqs.json
+    kind: content.faqs
+    name: radontrust
+  content.generate:
+    extra:
+      blog_posts: 22
+      cities: 68
+    id: /home/nick/directory-factory/factory/verticals/radontrust/src/content
+    kind: content.generate
+    name: radontrust
+  content.images:
+    extra:
+      articles: '26'
+      cities: '68'
+    id: /home/nick/directory-factory/factory/verticals/radontrust/images.json
+    kind: content.images
+    name: radontrust
+  content.interlink:
+    extra:
+      links_added: '86'
+    id: /home/nick/directory-factory/factory/verticals/radontrust/.interlink-stamp
+    kind: content.interlink
+    name: radontrust
+  content.lead_magnets:
+    extra:
+      count: 3
+    id: /home/nick/directory-factory/factory/verticals/radontrust/src/data/guides.json
+    kind: content.lead_magnets
+    name: radontrust
+  content.scrape:
+    extra:
+      count: 104
+    id: /home/nick/directory-factory/factory/verticals/radontrust/pipeline.db
+    kind: content.scrape
+    name: radontrust
+  d1.migrations:
+    extra:
+      applied: 8
+    id: directory_radontrust
+    kind: d1.migrations
+    name: radontrust
+  ga4.property:
+    extra:
+      measurement_id: G-2F0PPKFKJN
+    id: G-2F0PPKFKJN
+    kind: ga4.property
+    name: radontrust
+  github.repo:
+    extra: {}
+    id: nickedpalm/radontrust
+    kind: github.repo
+    name: nickedpalm/radontrust
+  gsc.verify:
+    extra:
+      api_verified: true
+      content: google-site-verification=-V9spdGiZTghhC9zDfey1112PrfMMdBkks7pWsby_-k
+    id: d753d119ee8afab208a2aee263ac1bfc
+    kind: gsc.verify
+    name: radontrust.com
+  listmonk.api_user:
+    extra:
+      password: 9zS__YYjolS1jxRf4E9EutFJxUkp1rqf
+    id: radontrust-api
+    kind: listmonk.api_user
+    name: radontrust-api
+  local.colors:
+    extra:
+      primary: '#0ba1f4'
+    id: /home/nick/directory-factory/factory/verticals/radontrust/colors.json
+    kind: local.colors
+    name: radontrust
+  local.logos:
+    extra:
+      copied: 11
+      total: 11
+    id: /home/nick/directory-factory/factory/verticals/radontrust/public
+    kind: local.logos
+    name: radontrust
+  local.scaffold:
+    extra:
+      domain: radontrust.com
+    id: /home/nick/directory-factory/factory/verticals/radontrust/vertical.json
+    kind: local.scaffold
+    name: radontrust
+  local.template_sync:
+    extra:
+      count: '20'
+      synced: src/components,src/pages,src/layouts,src/utils,src/lib,src/scripts,src/types,src/assets/styles,src/assets/fonts,_functions,migrations,src/config.ts,src/env.d.ts,src/types.d.ts,src/navigation.ts,astro.config.ts,tailwind.config.js,tsconfig.json,public/_headers,public/_redirects
+    id: /home/nick/directory-factory/factory/verticals/radontrust
+    kind: local.template_sync
+    name: radontrust
+  ses.domain_verify:
+    extra:
+      dkim_count: 3
+    id: radontrust.com
+    kind: ses.domain_verify
+    name: radontrust.com

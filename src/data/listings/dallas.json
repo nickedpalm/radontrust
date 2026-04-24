@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "polimaster-inc-dallas",
+    "name": "Polimaster, Inc.",
+    "city": "Dallas",
+    "state": "DC",
+    "address": "2300 Clarendon Blvd Ste 708, Arlington, VA 22201-3383",
+    "lat": 38.8809476,
+    "lng": -76.9778276,
+    "phone": "(703) 525-5075",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides radon mitigation and testing services near Washington DC.",
+    "certifications": [],
+    "services": [
+      "radon mitigation",
+      "radon testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:21:14",
+    "sentiment": null
+  }
+]

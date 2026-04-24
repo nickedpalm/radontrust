@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "swat-environmental-milwaukee",
+    "name": "SWAT Environmental",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "(414) 442-1300",
+    "website": "https://swat-radon.com",
+    "email": "swat@swat-radon.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional radon testing and mitigation specialists serving Milwaukee metro (including Kenosha, Racine) and Madison area.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:01",
+    "sentiment": null
+  },
+  {
+    "slug": "wisconsin-radon-environmental-milwaukee",
+    "name": "Wisconsin Radon & Environmental",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "(414) 477-6026",
+    "website": "https://wisconsinradon.org",
+    "email": "jerome@wisconsinradon.org",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert radon mitigation and vapor intrusion services for residential and commercial properties in greater Milwaukee and southeast Wisconsin, A+ BBB rating.",
+    "certifications": [],
+    "services": [
+      "radon mitigation",
+      "vapor intrusion mitigation",
+      "residential and commercial services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:01",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.5,
+      "keywords": [
+        "mitigation",
+        "specialists",
+        "customers",
+        "environmental"
+      ],
+      "highlights": [
+        {
+          "text": "Hear What Our Customers Have To Say About Us",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The Milwaukee Radon Mitigation Specialists",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Insufficient review data available; only website navigation elements and headers provided without actual customer testimonials or ratings."
+    }
+  },
+  {
+    "slug": "wisconsin-radon-services-milwaukee",
+    "name": "Wisconsin Radon Services",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "6082797853",
+    "website": "https://wisconsinradonservices.com",
+    "email": "wisconsinradonservices@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified radon testing and mitigation for residential and commercial properties in Madison and southern Wisconsin, including all electrical with system installs.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "system installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:20:01",
+    "sentiment": null
+  }
+]

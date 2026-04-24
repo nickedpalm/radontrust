@@ -1,0 +1,185 @@
+[
+  {
+    "slug": "mark-manfrede-kansas-city",
+    "name": "Mark Manfrede",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "NRPP certified radon mitigation specialist (RMS #106592) since 2014.",
+    "certifications": [],
+    "services": [
+      "radon mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:01",
+    "sentiment": null
+  },
+  {
+    "slug": "radon-pros-kansas-city",
+    "name": "Radon Pros",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "1681858407",
+    "website": "https://kcradonpros.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Family-owned radon inspection, testing, and mitigation for residential and commercial properties in Kansas City area.",
+    "certifications": [],
+    "services": [
+      "radon inspections",
+      "radon testing",
+      "radon mitigation systems"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:01",
+    "sentiment": null
+  },
+  {
+    "slug": "swat-radon-kansas-city",
+    "name": "SWAT Radon",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "(314) 678-6976",
+    "website": "https://swat-radon.com",
+    "email": "swat@swat-radon.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Local radon mitigation specialists providing testing and solutions for residential, commercial, real estate, and new construction in Missouri.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation",
+      "quotes in minutes"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:01",
+    "sentiment": null
+  },
+  {
+    "slug": "st-louis-radon-test-and-mitigation-kansas-city",
+    "name": "St. Louis Radon Test and Mitigation",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "636-200-2875",
+    "website": "https://www.stlradon.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Licensed and insured radon testing and mitigation company servicing St. Louis area and Illinois, certified by AARST.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation systems",
+      "certified professional services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:01",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "polite",
+        "friendly",
+        "quality workmanship",
+        "knowledgeable",
+        "on-time"
+      ],
+      "highlights": [
+        {
+          "text": "They were polite, professional, patient and friendly.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I was totally impressed with the knowledge, skill and professionalism shown by the St. Louis Radon Team.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The job was first rate, piping looks great, I'm very pleased with the entire experience.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They patiently answered my questions and explained. They even explained it all to my neighbor.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "St. Louis Radon Test and Mitigation has an exceptional reputation with uniformly positive reviews praising their professional staff, quality workmanship, attention to detail, and customer service excellence."
+    }
+  },
+  {
+    "slug": "the-radon-company-kansas-city",
+    "name": "The Radon Company",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "1773231211",
+    "website": "https://theradonco.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Radon testing and mitigation services for homes, businesses, and real estate in Missouri and Northern Arkansas since 2010.",
+    "certifications": [],
+    "services": [
+      "radon testing",
+      "radon mitigation installation",
+      "inspections and estimates"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:19:01",
+    "sentiment": null
+  }
+]

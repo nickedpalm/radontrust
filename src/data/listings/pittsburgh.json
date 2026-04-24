@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "home-radon-pros-pittsburgh",
+    "name": "Home Radon Pros",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "address": "",
+    "lat": 40.4406968,
+    "lng": -80.0025666,
+    "phone": "",
+    "website": "https://www.homeradonpros.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides radon mitigation and testing services in Pittsburgh for homeowners, real estate agents, and businesses with DEP-certified professionals.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:17:40",
+    "sentiment": null
+  }
+]

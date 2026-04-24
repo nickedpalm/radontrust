@@ -1,0 +1,138 @@
+{
+  "name": "Radon Mitigation Pros",
+  "brandName": "RadonTrust",
+  "slug": "radontrust",
+  "domain": "radontrust.com",
+  "siteUrl": "https://radontrust.com",
+  "tagline": "NRPP-certified radon pros, independently rated.",
+  "description": "The most comprehensive directory of NRPP- and NRSB-credentialed radon measurement and mitigation professionals in the United States.",
+  "jobValue": "$800-$1,500 per mitigation install ($150-400 for testing only)",
+  "industry": "home_services",
+  "primaryKeyword": "radon mitigation contractor",
+  "secondaryKeywords": [
+    "radon testing service",
+    "radon measurement professional",
+    "radon mitigation system installer",
+    "NRPP certified radon professional",
+    "sub-slab depressurization installer",
+    "post-mitigation verification"
+  ],
+  "certifications": [
+    "NRPP Certified Radon Measurement Professional",
+    "NRPP Certified Radon Mitigation Specialist",
+    "NRSB Certified Measurement Professional",
+    "NRSB Certified Mitigation Professional",
+    "AARST Professional Member",
+    "C-NRPP (Canadian National Radon Proficiency Program)"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Radon professionals measure indoor radon levels and, when elevated (>4 pCi/L per EPA), install active soil depressurization systems to vent radon gas safely above the roofline. Credentialed pros hold NRPP (National Radon Proficiency Program) or NRSB certification \u2014 separate credentials exist for measurement vs mitigation. Homeowners hire them during real-estate transactions, after a DIY test returns high, during new-construction planning in EPA Zone 1 areas, or when unexplained health concerns prompt a comprehensive IAQ workup. Reports document pre/post-mitigation pCi/L levels and the warranty on the system.\n",
+  "contactEmail": "contact@radontrust.com",
+  "buyerPersona": "homeowners",
+  "servicePhrase": "radon testing and mitigation",
+  "primaryCredential": "NRPP",
+  "buyerSearchContext": "when buying a home, after an elevated radon test result, or when building on radon-prone land",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "Nick built RadonTrust because the radon industry still mixes measurement and mitigation in ways that create conflict of interest \u2014 the same pro who tells you your level is high often wants to sell you the fix. This directory surfaces independent, credentialed professionals first.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/00w3cu8rg8pGa9ugeRa3u3g",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/7sY7sKazodK05Te1jXa3u3h",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/00w5kC6j8cFWgxS6Eha3u3i",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/8x29AS0YO9tKbdye6Ja3u3j",
+  "stripeFeaturedProductId": "prod_UFN2awzLwMHf8k",
+  "stripeCityProProductId": "prod_UFN2QtRnpZN5R1",
+  "stripeFeaturedMonthlyPriceId": "price_1TPqamCIgRyRDQ2PsKOc7uhJ",
+  "stripeFeaturedAnnualPriceId": "price_1TPqaoCIgRyRDQ2PZaopy353",
+  "stripeCityProMonthlyPriceId": "price_1TPqapCIgRyRDQ2PP60Z3lBK",
+  "stripeCityProAnnualPriceId": "price_1TPqaqCIgRyRDQ2PGpqcgxwc",
+  "pricing": {
+    "featuredMonthlyUsd": 49,
+    "featuredAnnualUsd": 441,
+    "cityProMonthlyUsd": 149,
+    "cityProAnnualUsd": 1341
+  },
+  "listmonkListId": "14",
+  "listmonkTplMagicLink": "32",
+  "listmonkTplLeadNotify": "33",
+  "listmonkTplGuideDelivery": "34",
+  "ga4MeasurementId": "G-2F0PPKFKJN",
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "G-2F0PPKFKJN",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "nrpp_certified",
+        "type": "boolean",
+        "label": "NRPP Certified Radon Mitigation Specialist",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'NRPP', 'RMS', 'National Radon Proficiency Program', certification badges, or credential numbers on homepage, about page, or footer"
+      },
+      {
+        "key": "nrsb_certified",
+        "type": "boolean",
+        "label": "NRSB Certified Radon Mitigation Specialist",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'NRSB', 'RRS', 'National Radon Safety Board', certification badges, or credential numbers on homepage, about page, or footer"
+      },
+      {
+        "key": "state_licensed",
+        "type": "boolean",
+        "label": "State Licensed",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Check for state license numbers, 'Licensed in [State]', regulatory compliance statements, or government credential references in credentials/licensing sections"
+      },
+      {
+        "key": "years_experience",
+        "type": "number",
+        "label": "Years of Experience",
+        "display": "range",
+        "facet": true,
+        "unit": "years",
+        "scrape_hint": "Extract from 'Since [year]', 'XX years experience', company founding date, or 'Serving [area] for XX years' statements on about/homepage"
+      },
+      {
+        "key": "liability_insured",
+        "type": "boolean",
+        "label": "Liability Insurance",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Find mentions of 'insured', 'liability insurance', 'bonded and insured', insurance certificates, or coverage amounts in credentials or footer sections"
+      },
+      {
+        "key": "aarst_compliant",
+        "type": "boolean",
+        "label": "ANSI/AARST Standards Compliant",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Search for 'AARST', 'ANSI standards', 'industry standards', 'EPA protocols', or quality assurance statements on services or methodology pages"
+      },
+      {
+        "key": "warranty_years",
+        "type": "number",
+        "label": "System Warranty",
+        "display": "text",
+        "facet": true,
+        "unit": "years",
+        "scrape_hint": "Extract warranty duration from 'X-year warranty', 'lifetime guarantee', warranty policy pages, or service guarantee sections; convert 'lifetime' to 99"
+      },
+      {
+        "key": "post_mitigation_testing",
+        "type": "boolean",
+        "label": "Post-Mitigation Testing Included",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'post-mitigation test', 'retest included', 'verification testing', 'follow-up testing', or service package details confirming post-install radon measurement"
+      }
+    ]
+  }
+}

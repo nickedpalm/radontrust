@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "decon-environmental-engineering-inc-miami",
+    "name": "Decon Environmental & Engineering, Inc.",
+    "city": "Miami",
+    "state": "FL",
+    "address": "2652 NW 31st Avenue, Miami, FL",
+    "lat": 25.8001303,
+    "lng": -80.2461872,
+    "phone": "(954) 485-8800",
+    "website": "Not provided in search results",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Florida Department of Health certified radon mitigation business. Serves Broward, Palm Beach, Miami Dade counties and statewide. Certification expires 08/11/2026.",
+    "certifications": [],
+    "services": [
+      "Radon Mitigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-24 16:17:21",
+    "sentiment": null
+  }
+]
